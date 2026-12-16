@@ -1,0 +1,11 @@
+{
+  "name": "Acarpediem Store",
+  "short_name": "Acarpediem",
+  "description": "Punto de venta de heladería",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3f6f8",
+  "theme_color": "#0d9488"
+}
