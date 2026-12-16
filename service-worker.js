@@ -1,4 +1,4 @@
-const CACHE_NAME = 'acarpediem-store-v1';
+const CACHE_NAME = 'acarpediem-store-v2';
 
 const FILES_TO_CACHE = [
   './',
