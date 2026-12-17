@@ -1,23 +1,23 @@
 {
-  "name": "Acarpediem Store",
-  "short_name": "Acarpediem",
-  "description": "Punto de venta de heladería",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "orientation": "any",
-  "background_color": "#f3f6f8",
-  "theme_color": "#0d9488",
-  "icons": [
-    {
-      "src": "./icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "./icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png"
-    }
-  ]
+"name": "Acarpediem Store - POS & Finanzas",
+"short_name": "Acarpediem",
+"description": "Punto de venta, finanzas, cuadratura y mercadería para heladería",
+"start_url": "./index.html",
+"scope": "./",
+"display": "standalone",
+"orientation": "any",
+"background_color": "#f3f6f8",
+"theme_color": "#0d9488",
+"icons": [
+{
+"src": "./icons/icon-192.png",
+"sizes": "192x192",
+"type": "image/png"
+},
+{
+"src": "./icons/icon-512.png",
+"sizes": "512x512",
+"type": "image/png"
+}
+]
 }
